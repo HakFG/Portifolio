@@ -416,7 +416,7 @@ export default function Home() {
 
       {/* ── FOOTER ────────────────────────────────────────────────────────── */}
       <footer className="border-t border-zinc-100 py-8 px-6 max-w-5xl mx-auto flex flex-col sm:flex-row justify-between items-center gap-4">
-        <span className="text-sm font-bold text-zinc-400">© 2025 {USER_DATA.name}. {currentLang === "pt" ? "Todos os direitos reservados." : "All rights reserved."}</span>
+        <span className="text-sm font-bold text-zinc-400">© 2026 {USER_DATA.name}. {currentLang === "pt" ? "Todos os direitos reservados." : "All rights reserved."}</span>
         <div className="flex gap-6">
           {navLinks.map((l) => (
             <a key={l.name} href={l.href} className="text-xs font-black uppercase tracking-widest text-zinc-400 hover:text-zinc-900 transition-colors">{l.name}</a>
